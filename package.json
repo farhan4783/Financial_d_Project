@@ -1,0 +1,11 @@
+{
+    "name": "aiaiaiaiai-frontend",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "vite --port 3003",
+        "start": "vite --port 3003"
+    },
+    "devDependencies": {
+        "vite": "^5.0.0"
+    }
+}
